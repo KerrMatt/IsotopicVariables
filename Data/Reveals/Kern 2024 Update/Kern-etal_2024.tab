@@ -1,0 +1,102 @@
+/* DATA DESCRIPTION:
+Citation:	Kern, Oliver A; Maier, Andreas; Vercauteren, Nikki (2025): REVEALS land-cover reconstructions for Europe during the Late Pleistocene (75-15 ka BP) [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.973049
+Abstract:	We present the first pollen-based REVEALS land-cover reconstructions of Europe during the late Last Glacial period from Europe. The results are based on fossil pollen data from 61 sites in Europe and bordering regions, using 38 plant taxa in total. The reconstruction uses the "Regional Estimates of VEgetation Abundance from Large Sites"(REVEALS) model that factors in the relative pollen productivity (RPPs) and fall speed of pollen (FSP) (Sugita, 2007). All REVEALS estimates and their Standard Erorrs are given in proportions for each site in 1kyr time steps from 75 to 15 ka BP. Moreover, we provide the RPP and FSP table, which was adapted from Githumbi et al. (2022) and Serge et al. (2023). We also include REVEALS land-cover reconstructions of the same dataset, using the RPP compilation of Wieczorek & Herzschuh (2020) as well as optimized RPP data after Schild et al. (2024) to highlight the impact of different RPP data on REVEALS land-cover reconstructions.
+Keyword(s):	Europe; Land-cover; Last Glacial; Late Pleictocene; palynology; Pollen; reconstruction; REVEALS; Vegetation
+Related to:	Kern, Oliver A (2024): PALVEG - Visualisation tool for pollen-based REVEALS land-cover reconstructions [software]. Zenodo, https://doi.org/10.5281/ZENODO.12782121
+	Kern, Oliver A (2024): Pollen-based land-cover reconstruction in R using the REVEALS method [software]. Zenodo, https://doi.org/10.5281/ZENODO.12625222
+	Kern, Oliver A (2025): PALVEG source metadata. Zenodo, https://doi.org/10.5281/ZENODO.16812766
+References:	Githumbi, Esther; Fyfe, Ralph M; Gaillard, Marie-José; Trondman, Anna-Kari; Mazier, Florence; Nielsen, Anne Birgitte; Poska, Anneli; Sugita, Shinya; Woodbridge, Jessie; Azuara, Julien; Feurdean, Angelica; Grindean, Roxana; Lebreton, Vincent; Marquer, Laurent; Combourieu-Nebout, Nathalie; Stancikaite, Migle; Tantau, Ioan; Tonkov, Spassimir; Shumilovskikh, Lyudmila S; LandClimII contributors (2022): European pollen-based REVEALS land-cover reconstructions for the Holocene: methodology, mapping and potentials. Earth System Science Data, 14(4), 1581-1619, https://doi.org/10.5194/essd-14-1581-2022
+	Schild, Laura; Ewald, Peter; Li, Chenzhi; Hébert, Raphaël; Laepple, Thomas; Herzschuh, Ulrike (2025): LegacyVegetation: Northern Hemisphere reconstruction of past plant cover and total tree cover from pollen archives of the last 14 kyr. Earth System Science Data, 17(5), 2007-2033, https://doi.org/10.5194/essd-17-2007-2025
+	Sugita, Shinya (2007): Theory of quantitative reconstruction of vegetation I: pollen from large sites REVEALS regional vegetation composition. The Holocene, 17(2), 229-241, https://doi.org/10.1177/0959683607075837
+	Wieczorek, Mareike; Herzschuh, Ulrike (2020): Compilation of relative pollen productivity (RPP) estimates and taxonomically harmonised RPP datasets for single continents and Northern Hemisphere extratropics. Earth System Science Data, 12(4), 3515-3528, https://doi.org/10.5194/essd-12-3515-2020
+Funding:	University of Cologne, grant/award no. PB22-081: HESCOR - Human & Earth System Coupled Research
+Coverage:	MEDIAN LATITUDE: 44.969424 * MEDIAN LONGITUDE: 15.041504 * SOUTH-BOUND LATITUDE: 31.500000 * WEST-BOUND LONGITUDE: -9.530000 * NORTH-BOUND LATITUDE: 67.270000 * EAST-BOUND LONGITUDE: 50.233330
+	DATE/TIME START: 1965-08-15T00:00:00 * DATE/TIME END: 2003-09-01T00:00:00
+	MINIMUM ELEVATION: -0.2 m * MAXIMUM ELEVATION: 2243.0 m
+Event(s):	Abric_Romani * LATITUDE: 41.530000 * LONGITUDE: 1.680000 * ELEVATION: 350.0 m
+	Amsoldingersee * LATITUDE: 46.730000 * LONGITUDE: 7.580000
+	Azzano_Decimo * LATITUDE: 45.883300 * LONGITUDE: 12.716500 * ELEVATION: 10.0 m
+	Bajondillo * LATITUDE: 36.620000 * LONGITUDE: -4.500000
+	Brameloup * LATITUDE: 44.740000 * LONGITUDE: 3.080000
+	Brentenlohe * LATITUDE: 49.790000 * LONGITUDE: 12.460000
+	CORREO (boring1) * LATITUDE: 44.508333 * LONGITUDE: 5.983056 * DATE/TIME: 1998-06-30T00:00:00 * ELEVATION: 1090.0 m * LOCATION: Correo, France * COMMENT: South french Alpes mountains. Local vegetation: Grassland. Area: 1.04 ha. Peat gutter. Physiography: glacis-bank. Surrounding vegetation: oak and beech grove.
+	Dar_Fatma * LATITUDE: 36.820000 * LONGITUDE: 8.770000
+	Dead_Sea * LATITUDE: 31.500000 * LONGITUDE: 35.470000
+	El_Portalet * LATITUDE: 42.800000 * LONGITUDE: -0.390000
+	ELSA (Eifel Laminated Sediment Archive) * LATITUDE: 50.160000 * LONGITUDE: 6.830000 * COMMENT: Combination of different ELSA-Cores
+	Feher-to_Kardokut * LATITUDE: 46.320000 * LONGITUDE: 20.080000
+	FOURNEAU * LATITUDE: 48.444444 * LONGITUDE: -0.191667 * LOCATION: Le Fourneau, France
+	Fueramoos (Füramoos) * LATITUDE: 47.980000 * LONGITUDE: 9.880000
+	Ghab * LATITUDE: 35.680000 * LONGITUDE: 36.300000
+	Glendalough_Valley * LATITUDE: 53.020000 * LONGITUDE: -6.390000
+	Grande_Pile * LATITUDE: 47.730000 * LONGITUDE: 6.500000
+	IOANNINA * LATITUDE: 39.762500 * LONGITUDE: 20.730556 * DATE/TIME: 1965-08-15T00:00:00 * ELEVATION: 470.0 m * LOCATION: Ioannina I, Greece * METHOD/DEVICE: Dachnowski corer (DACH) * COMMENT: 2 km north of Kato Lapsisto. Core diameter: 3.6 cm. Area: 2000 ha. Marshland and cultured land. Physiography: valley fill. Surrounding vegetation: submediterranean forest.
+	JABLUNKA * LATITUDE: 49.383333 * LONGITUDE: 17.950000 * ELEVATION: 322.0 m * LOCATION: Jablunka, Czech Republic * COMMENT: Into Jablunka village (western Beskydy).
+	Jammertal * LATITUDE: 48.100000 * LONGITUDE: 9.720000
+	KOPAIS * LATITUDE: 38.483333 * LONGITUDE: 23.066667 * DATE/TIME: 1973-06-30T00:00:00 * ELEVATION: 10.0 m * LOCATION: Kopais, Greece
+	KUPENA * LATITUDE: 41.983333 * LONGITUDE: 24.333333 * DATE/TIME: 1986-06-30T00:00:00 * ELEVATION: 1300.0 m * LOCATION: Kupena, Bulgaria * METHOD/DEVICE: Russian peat corer (RPC) * COMMENT: East side of mire. Core diameter: 5 cm. Area: 8 ha. Peat bog. Physiography: Western Rhodopes Mountains. Surrounding vegetation: Pinus sylvestris forest.
+	LABSKYDU (Labský dul) * LATITUDE: 50.766110 * LONGITUDE: 15.554720 * ELEVATION: 1199.0 m * LOCATION: Kralovehradecky Kraj, Czech republic * METHOD/DEVICE: Eijkelkamp Kammerbohrer (EKB) (URI: https://en.eijkelkamp.com/products/water-bottom-sampling-equipment/sediment-core-sampler-type-beeker.html) * COMMENT: Peat bog. Physiography: cirque basin. Surrounding vegetation: open forest. Moraine Dammed Lake
+	Lac_de_Siguret * LATITUDE: 44.610000 * LONGITUDE: 6.560000
+	Lac_du_Bouchet * LATITUDE: 44.830000 * LONGITUDE: 3.820000 * ELEVATION: 1200.0 m
+	Lagaccione * LATITUDE: 42.570000 * LONGITUDE: 11.800000 * ELEVATION: 355.0 m
+	Lago_de_Ajo * LATITUDE: 43.040000 * LONGITUDE: -6.140000
+	Lago_della_Costa * LATITUDE: 45.270000 * LONGITUDE: 11.740000
+	Lago_dellOrgials (Lago dellOrgials, ORG) * LATITUDE: 44.215878 * LONGITUDE: 7.137519 * DATE/TIME: 2003-09-01T00:00:00 * ELEVATION: 2243.0 m * LOCATION: Italy * METHOD/DEVICE: HON-Kajak sediment corer (HONK) (URI: https://doi.org/10.1007/BF00153740) * COMMENT: Sampled by: Walter Finsinger, Willi Tanner, Adriano Ribolini
+	Lago_Grande_di_Monticchio * LATITUDE: 40.931700 * LONGITUDE: 15.604900 * ELEVATION: 656.0 m * Recovery: 72.5 m * LOCATION: Basilicata, southern Italy * METHOD/DEVICE: Core drilling (CDRILL)
+	Lake_Banyoles * LATITUDE: 42.130000 * LONGITUDE: 2.750000
+	Lake_Iznik * LATITUDE: 40.430000 * LONGITUDE: 29.530000
+	Lake_Nero * LATITUDE: 57.180000 * LONGITUDE: 39.450000
+	Lake_Ohrid * LATITUDE: 41.050000 * LONGITUDE: 20.720000
+	Lake_Urmia_II * LATITUDE: 37.790000 * LONGITUDE: 45.380000
+	Lake_Van * LATITUDE: 38.667000 * LONGITUDE: 42.669000 * ELEVATION: 1649.0 m * Lake water depth: c. 357 m * LOCATION: Eastern Anatolian high plateau, Turkey * METHOD/DEVICE: Composite Core (COMPCORE) * COMMENT: Surface area of 3574 km**2; Volume ~607 km**3; Minimum depth: 14.7 mcblf; Maximum depth: 144.7 mcblf (meter composite below lake floor); Minimum age: 32.7 ka BP, Maximum age: 334.5 ka BP
+	Lake_Xinias * LATITUDE: 39.050000 * LONGITUDE: 22.270000
+	Les_Echets * LATITUDE: 45.900000 * LONGITUDE: 4.930000
+	Lobsigensee * LATITUDE: 47.030000 * LONGITUDE: 7.300000
+	Medininkai * LATITUDE: 54.550000 * LONGITUDE: 25.620000
+	Megali_Limni * LATITUDE: 39.102500 * LONGITUDE: 26.320800 * ELEVATION: 323.0 m
+	Moershoofd * LATITUDE: 51.250000 * LONGITUDE: 3.520000
+	Nagy-mohos-to * LATITUDE: 48.340000 * LONGITUDE: 20.430000
+	Navarres * LATITUDE: 39.100000 * LONGITUDE: -0.680000 * ELEVATION: 225.0 m
+	Nesseltalgraben * LATITUDE: 47.656667 * LONGITUDE: 13.046667
+	Padul_basin (Padul) * LATITUDE: 37.000000 * LONGITUDE: -3.670000
+	Plesheevo_Lake * LATITUDE: 56.770000 * LONGITUDE: 38.780000
+	Reenadinna_Wood * LATITUDE: 52.000000 * LONGITUDE: -9.530000
+	Safarka * LATITUDE: 48.870000 * LONGITUDE: 20.400000
+	Sogut_Golu * LATITUDE: 37.000000 * LONGITUDE: 29.900000
+	Stracciacappa * LATITUDE: 42.130000 * LONGITUDE: 12.320000 * ELEVATION: 220.0 m
+	Straldzha_mire * LATITUDE: 42.630000 * LONGITUDE: 26.780000
+	STURSIN * LATITUDE: 48.519444 * LONGITUDE: -0.253333 * LOCATION: Saint-Ursin, France
+	Tenaghi_Philippon * LATITUDE: 40.167000 * LONGITUDE: 24.333000 * LOCATION: Aegean Sea * METHOD/DEVICE: Multiple investigations (MULT)
+	Terneuzen_nieuwe_sluis_A36 * LATITUDE: 51.340000 * LONGITUDE: 3.820000
+	Timan_Ridge * LATITUDE: 67.270000 * LONGITUDE: 48.710000
+	Valle_di_Castiglione * LATITUDE: 41.900000 * LONGITUDE: 12.760000 * ELEVATION: 44.0 m
+	Verdeospesoa_mire * LATITUDE: 43.060000 * LONGITUDE: -2.860000
+	Villarquemado * LATITUDE: 40.500000 * LONGITUDE: -1.300000
+	YAMOZERO * LATITUDE: 65.016670 * LONGITUDE: 50.233330 * ELEVATION: -0.2 m * LOCATION: Asia
+	ZERIBAR * LATITUDE: 35.533333 * LONGITUDE: 46.116667 * LOCATION: Lake Zeribar, Iran
+Parameter(s):	Binary Object (Binary) * PI: Kern, Oliver A (https://orcid.org/0000-0002-9959-3509, oliver.kern@geow.uni-heidelberg.de)
+	Binary Object (File Size) [Bytes] (Binary (Size)) * PI: Kern, Oliver A (https://orcid.org/0000-0002-9959-3509, oliver.kern@geow.uni-heidelberg.de)
+	File content (Content) * PI: Kern, Oliver A (https://orcid.org/0000-0002-9959-3509, oliver.kern@geow.uni-heidelberg.de)
+	Reference/source (Reference) * PI: Kern, Oliver A (https://orcid.org/0000-0002-9959-3509, oliver.kern@geow.uni-heidelberg.de)
+License:	Creative Commons Attribution 4.0 International (CC-BY-4.0) (URI: https://creativecommons.org/licenses/by/4.0/)
+Status:	Curation Level: Enhanced curation (URI: https://wiki.pangaea.de/wiki/Curation_levels)
+Size:	37 data points
+Files:	All files referred to in data matrix can be downloaded in one go as ZIP <https://download.pangaea.de/dataset/973049/allfiles.zip> or TAR <https://download.pangaea.de/dataset/973049/allfiles.tar> (PANGAEA user account required). To download single files, use the filename from data matrix appended to "https://download.pangaea.de/dataset/973049/files/".
+*/
+Binary	Binary (Size) [Bytes]	Content	Reference
+REVEALS_site_metadata.xlsx	30.7 kBytes	Metadata for all sites included in the REVEALS land-cover reconstructions. Includes site name, latitude, longitude, basin size, basin type, and site ID.	
+REV_aggregated_Kern.csv	802.9 kBytes	REVEALS land-cover estimates using aggregated data for each site	
+REV_aggregated_Schild.csv	810.2 kBytes	REVEALS land-cover estimates using aggregated data for each site after Schild et al., 2024	
+REV_aggregated_Wieczorek.csv	801.6 kBytes	REVEALS land-cover estimates using aggregated data for each site after Wieczorek & Herzschuh, 2020	https://doi.org/10.5194/essd-12-3515-2020
+REV_norm_Kern.csv	2.2 MBytes	REVEALS land-cover estimates using non-aggregated data for each site	
+REV_norm_Schild.csv	2.2 MBytes	REVEALS land-cover estimates using non-aggregated data for each site after Wieczorek & Herzschuh, 2020	https://doi.org/10.5194/essd-12-3515-2020
+REV_norm_Wieczorek.csv	2.2 MBytes	REVEALS land-cover estimates using non-aggregated data for each site after Schild et al., 2024	
+REV_SE_aggregated_Kern.csv	805.8 kBytes	REVEALS land-cover Standard Errors using aggregated data for each site	
+REV_SE_aggregated_Schild.csv	816.7 kBytes	REVEALS land-cover Standard Errors using aggregated data for each site after Schild et al., 2024	
+REV_SE_aggregated_Wieczorek.csv	808.2 kBytes	REVEALS land-cover Standard Errors using aggregated data for each site after Wieczorek & Herzschuh, 2020	https://doi.org/10.5194/essd-12-3515-2020
+REV_SE_norm_Kern.csv	2.2 MBytes	REVEALS land-cover Standard Errors using non-aggregated data for each site	
+REV_SE_norm_Schild.csv	2.2 MBytes	REVEALS land-cover Standard Errors using non-aggregated data for each site after Schild et al., 2024	
+REV_SE_norm_Wieczorek.csv	2.2 MBytes	REVEALS land-cover Standard Errors using non-aggregated data for each site after Wieczorek & Herzschuh, 2020	https://doi.org/10.5194/essd-12-3515-2020
+RPP_compilation_Wieczorek.xlsx	12.8 kBytes	RPP_compilation_Wieczorek.xlsx - compilation of RPP and FSP values (after WIeczorek & Herzschuh, 2020)	https://doi.org/10.5194/essd-12-3515-2020
+RPP_optimized_Schild.xlsx	16.4 kBytes	Optimized RPP values (after Schild et al., 2024)	
+RPP_table_Kern.xlsx	12.9 kBytes	RPP and FSP values for all taxa used (required to run REVEALS)	
